@@ -34,22 +34,24 @@ Trabalho no Linux, com CachyOS e KDE Plasma. Desenvolvo direto do terminal, com 
 <!--START_SECTION:stats-->
 **📊 Meus números no GitHub (últimos 12 meses)**
 
-> 🏆 5.805 contribuições
+> 🏆 5.806 contribuições
 >
 > 🔒 5.659 delas em repositórios privados
 >
 > 📦 7 repositórios públicos
+>
+> 🔑 27 repositórios privados
 
 📅 **Sou mais produtivo na quarta-feira**
 
 ```text
-Segunda-feira   767 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   13.21 %
+Segunda-feira   764 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   13.16 %
 Terça-feira     713 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   12.28 %
-Quarta-feira    928 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.99 %
-Quinta-feira    855 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   14.73 %
-Sexta-feira     888 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.30 %
-Sábado          742 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   12.78 %
-Domingo         912 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.71 %
+Quarta-feira    928 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.98 %
+Quinta-feira    856 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   14.74 %
+Sexta-feira     889 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.31 %
+Sábado          741 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   12.76 %
+Domingo         915 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.76 %
 ```
 
 <sub>Atualizado automaticamente em 11/12/2026.</sub>

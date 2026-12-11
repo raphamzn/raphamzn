@@ -3,7 +3,10 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const USER = process.env.PROFILE_USER || 'raphamzn';
-const TOKEN = process.env.GITHUB_TOKEN;
+// PROFILE_TOKEN (token pessoal, só leitura) enxerga os repositórios privados; o GITHUB_TOKEN da
+// Action não. Sem ele, na Action, repete o número de privados que já está no README.
+const TOKEN = process.env.PROFILE_TOKEN || process.env.GITHUB_TOKEN;
+const VE_PRIVADOS = !!process.env.PROFILE_TOKEN || !process.env.GITHUB_ACTIONS;
 const README = new URL('../../README.md', import.meta.url);
 const START = '<!--START_SECTION:stats-->';
 const END = '<!--END_SECTION:stats-->';
@@ -13,6 +16,7 @@ if (!TOKEN) throw new Error('GITHUB_TOKEN ausente');
 const query = `query($login: String!) {
   user(login: $login) {
     repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) { totalCount }
+    privados: repositories(ownerAffiliations: OWNER, privacy: PRIVATE) { totalCount }
     contributionsCollection {
       restrictedContributionsCount
       contributionCalendar {
@@ -31,7 +35,10 @@ const res = await fetch('https://api.github.com/graphql', {
 const json = await res.json();
 if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors || json));
 
-const { repositories, contributionsCollection: cc } = json.data.user;
+const { repositories, privados, contributionsCollection: cc } = json.data.user;
+const readme = readFileSync(README, 'utf8');
+const anterior = readme.match(/🔑 ([\d.]+) repositórios privados/)?.[1];
+const qtdPrivados = VE_PRIVADOS ? privados.totalCount.toLocaleString('pt-BR') : anterior;
 const cal = cc.contributionCalendar;
 
 const fmt = (n) => n.toLocaleString('pt-BR');
@@ -63,7 +70,7 @@ const bloco = `${START}
 > 🔒 ${fmt(cc.restrictedContributionsCount)} delas em repositórios privados
 >
 > 📦 ${fmt(repositories.totalCount)} repositórios públicos
-
+${qtdPrivados ? `>\n> 🔑 ${qtdPrivados} repositórios privados\n` : ''}
 📅 **Sou mais produtivo na ${nomes[melhor].toLowerCase()}**
 
 \`\`\`text
@@ -73,7 +80,6 @@ ${linhas.join('\n')}
 <sub>Atualizado automaticamente em ${hoje}.</sub>
 ${END}`;
 
-const readme = readFileSync(README, 'utf8');
 const ini = readme.indexOf(START);
 const fim = readme.indexOf(END);
 if (ini < 0 || fim < 0) throw new Error('marcadores não encontrados no README');
