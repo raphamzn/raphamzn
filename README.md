@@ -5,8 +5,6 @@
 [![LinkedIn](https://img.shields.io/badge/-Raphael%20Abreu-201B2D?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphamzn)
 ![Rio de Janeiro](https://img.shields.io/badge/-Rio%20de%20Janeiro%20·%20remoto-201B2D?style=flat-square&logo=googlemaps&logoColor=white)
 
-No dia a dia uso IA como parte do fluxo de desenvolvimento, direto do terminal com Claude Code e Codex.
-
 ### 🛠️ Stack
 
 ![React](https://img.shields.io/badge/-React-201B2D?style=flat-square&logo=react&logoColor=61DAFB)
@@ -24,10 +22,14 @@ No dia a dia uso IA como parte do fluxo de desenvolvimento, direto do terminal c
 ![Redis](https://img.shields.io/badge/-Redis-201B2D?style=flat-square&logo=redis&logoColor=FF4438)
 ![Docker](https://img.shields.io/badge/-Docker-201B2D?style=flat-square&logo=docker&logoColor=2496ED)
 
-### 🚀 Projetos em destaque
+### 🐧 Setup
 
-- **[team-task](https://github.com/raphamzn/team-task)**: app de tarefas por times. API REST em NestJS + Prisma e app mobile em React Native (Expo) + TypeScript, com React Query (updates otimistas com rollback), Zustand e testes em Jest.
-- **[order-management](https://github.com/raphamzn/order-management)**: gestão de ordens de venda, com cadastros, agendamento e trilha de auditoria. Back-end em NestJS + Prisma + PostgreSQL, front-end em Next.js + Tailwind, tudo subindo com Docker Compose.
+![Linux](https://img.shields.io/badge/-Linux-201B2D?style=flat-square&logo=linux&logoColor=FCC624)
+![CachyOS](https://img.shields.io/badge/-CachyOS-201B2D?style=flat-square&logo=cachyos&logoColor=00CCFF)
+![KDE Plasma](https://img.shields.io/badge/-KDE%20Plasma-201B2D?style=flat-square&logo=kde&logoColor=1D99F3)
+![herdr](https://img.shields.io/badge/-herdr-201B2D?style=flat-square&logo=gnometerminal&logoColor=white)
+
+Trabalho no Linux, com CachyOS e KDE Plasma. Desenvolvo direto do terminal, com o [herdr](https://herdr.dev) organizando as sessões dos agentes de IA que uso no dia a dia, Claude Code e Codex.
 
 <!--START_SECTION:stats-->
 **📊 Meus números no GitHub (últimos 12 meses)**
