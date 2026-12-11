@@ -29,7 +29,11 @@
 ![KDE Plasma](https://img.shields.io/badge/-KDE%20Plasma-201B2D?style=flat-square&logo=kde&logoColor=1D99F3)
 ![herdr](https://img.shields.io/badge/-herdr-201B2D?style=flat-square&logo=gnometerminal&logoColor=white)
 
-Trabalho no Linux, com CachyOS e KDE Plasma. Desenvolvo direto do terminal, com o [herdr](https://herdr.dev) organizando as sessões dos agentes de IA que uso no dia a dia, Claude Code e Codex.
+- **Sistema operacional:** Linux
+- **Distro:** CachyOS
+- **Desktop Environment:** KDE Plasma
+
+Utilizo o [herdr](https://herdr.dev) para organizar as sessões dos agentes de IA que uso no dia a dia: Claude Code, Codex e Agy.
 
 <!--START_SECTION:stats-->
 **📊 Meus números no GitHub (últimos 12 meses)**
