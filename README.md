@@ -38,9 +38,9 @@ Utilizo o [herdr](https://herdr.dev) para organizar as sessões dos agentes de I
 <!--START_SECTION:stats-->
 **📊 Meus números no GitHub (últimos 12 meses)**
 
-> 🏆 5.807 contribuições
+> 🏆 5.800 contribuições
 >
-> 🔒 5.659 delas em repositórios privados
+> 🔒 5.651 delas em repositórios privados
 >
 > 📦 7 repositórios públicos
 >
@@ -49,14 +49,14 @@ Utilizo o [herdr](https://herdr.dev) para organizar as sessões dos agentes de I
 📅 **Sou mais produtivo na quarta-feira**
 
 ```text
-Segunda-feira   767 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   13.21 %
-Terça-feira     713 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   12.28 %
-Quarta-feira    928 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.98 %
-Quinta-feira    855 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   14.72 %
-Sexta-feira     890 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.33 %
-Sábado          742 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   12.78 %
-Domingo         912 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.71 %
+Segunda-feira   770 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   13.28 %
+Terça-feira     712 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   12.28 %
+Quarta-feira    927 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.98 %
+Quinta-feira    846 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   14.59 %
+Sexta-feira     891 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.36 %
+Sábado          742 contribuições     ███░░░░░░░░░░░░░░░░░░░░░░   12.79 %
+Domingo         912 contribuições     ████░░░░░░░░░░░░░░░░░░░░░   15.72 %
 ```
 
-<sub>Atualizado automaticamente em 11/12/2026.</sub>
+<sub>Atualizado automaticamente em 15/12/2026.</sub>
 <!--END_SECTION:stats-->
